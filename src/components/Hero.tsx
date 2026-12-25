@@ -39,7 +39,7 @@ export default function Hero() {
               Welcome to my portfolio
             </h2>
             <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-              Hi, I'm <br />
+              Hi, I&apos;m <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[var(--primary)] to-[var(--secondary)]">
                 Abhishek Sharma
               </span>

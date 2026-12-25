@@ -20,7 +20,7 @@ export default function Contact() {
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-lg">
             Whether you have a question, a project proposal, or just want to say hi, 
-            I'll try my best to get back to you!
+            I&apos;ll try my best to get back to you!
           </p>
         </motion.div>
 
